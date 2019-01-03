@@ -5,5 +5,11 @@ As we move further into the 21st century, the world faces many new and unexpecte
 
 Some of the most dramatic climate change induced problems are listed here:
 
-[Decreased Agricultural Productivity and Increased Food Insecurity](https://www.annualreviews.org/doi/abs/10.1146/annurev-publhealth-031816-044356 http://advances.sciencemag.org/content/2/8/e1501452)
+[Decreased Agricultural Productivity and Increased Food Insecurity](http://advances.sciencemag.org/content/2/8/e1501452)
+
+[Flooding from ice losses, water expansion, storm surges, higher rainfall](https://www.nature.com/articles/s41598-017-17966-y)
+
+[Sea-level rise caused by climate change and its implications for society](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3758961/)
+
+
 
