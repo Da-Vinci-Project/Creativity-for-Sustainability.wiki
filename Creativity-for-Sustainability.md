@@ -11,5 +11,7 @@ Some of the most dramatic climate change induced problems are listed here:
 
 [Sea-level rise caused by climate change and its implications for society](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3758961/)
 
+[Decades of satellite monitoring reveal Antarctic ice loss](https://www.sciencedaily.com/releases/2018/06/180613163031.htm)
+
 
 
