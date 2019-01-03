@@ -9,8 +9,6 @@ Some of the most dramatic climate change induced problems are listed here:
 
 [Flooding from ice losses, water expansion, storm surges, higher rainfall](https://www.nature.com/articles/s41598-017-17966-y)
 
-[Sea-level rise caused by climate change and its implications for society](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3758961/)
-
 [Decades of satellite monitoring reveal Antarctic ice loss](https://www.sciencedaily.com/releases/2018/06/180613163031.htm)
 
 [Increased Storm Related Infrastructure Damage](https://www.theguardian.com/environment/2018/nov/23/climate- change-america-us-government-report)
