@@ -10,6 +10,6 @@ To get an overview please start [here.](https://github.com/Da-Vinci-Project/Crea
 
 Then click [here](https://github.com/Da-Vinci-Project/Creativity-for-Sustainability/wiki/Plan-of-Action).
 
-If you are interested in joining us then feel free to [get in touch](mailto:"davinciproject.icloud.com").
+If you are interested in joining us then feel free to [get in touch](mailto:"da_vinci_project@icloud.com").
 
 This is the whiteboard for the project.....
