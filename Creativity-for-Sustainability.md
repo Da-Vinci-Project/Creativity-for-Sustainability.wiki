@@ -13,4 +13,5 @@ Some of the most dramatic climate change induced problems are listed here:
 
 [Increased Storm Related Infrastructure Damage](https://www.theguardian.com/environment/2018/nov/23/climate-change-america-us-government-report)
 
+[Environmental Refugees and Internally Displaced Persons](https://www.eesi.org/papers/view/issue-brief-the-national-security- impacts-of-climate-change)
 
